@@ -10,6 +10,30 @@ Create a discord bot written in python that interacts with a solidity smart cont
 
 🙊?
 
+# MosCow
+
+## Must
+
+- be open source (will be hosted on the Tomb Finance github with the creators of the bot as maintainers and of course mentioned as authors)
+- Support for FTM and TOMB (preferably with config which allows to replace/introduce new token from Fantom Opera)
+- Allow deposits from anyone
+- Limit who can give tips by discord roles
+- Withdrawls transfers 1% of withdrawn amount to DAO
+- Primary interface is via trigger commands in discord, secondary interface via python CLI
+- No one can withdraw balances of other users
+
+## Should
+
+- be a simple and easy to maintain codebase
+
+## Could
+
+- Support tokens other than FTM and TOMB
+
+## Will Not
+
+
+
 # References
 
 Python Web3 Docs:
