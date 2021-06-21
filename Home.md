@@ -24,14 +24,17 @@ Create a discord bot written in python that interacts with a solidity smart cont
 
 ## Should
 
+- be easy to deploy, and migrate to different hosts/service providers
 - be a simple and easy to maintain codebase
+- avoid functions that internally modify state as much as possible(Immutability), pass around functions instead of data
+- avoid functions >100 lines
+- break up single files >1000 lines into separate modules
 
 ## Could
 
 - Support tokens other than FTM and TOMB
 
 ## Will Not
-
 
 
 # References
